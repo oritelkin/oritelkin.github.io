@@ -61,7 +61,7 @@ document.querySelectorAll('form[data-form]').forEach(form => {
     chips.forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
     const who = chip.dataset.who;
     document.querySelectorAll('.qcard').forEach(q => {
-      q.hidden = !(who === 'all' || q.dataset.who === who);
+      q.hidden = !(who === 'all' || q.dataset.who.split(' ').includes(who));
     });
   }));
 })();
