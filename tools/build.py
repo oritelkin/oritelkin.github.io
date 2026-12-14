@@ -334,8 +334,6 @@ quotes = [
   ('parton','דולי פרטון','תגלו מי אתם,|ותעשו את זה בכוונה.','red'),
   ('parton','דולי פרטון','סערות גורמות לעצים|להעמיק שורשים.','green'),
   ('white epston','מייקל וייט ודייוויד אפסטון','הבעיה היא הבעיה,|האדם אינו הבעיה.','violet'),
-  ('white','מייקל וייט','התהליך הטיפולי|החזק ביותר שאני מכיר|הוא לתרום|לפיתוח עשיר של הסיפור.','blue'),
-  ('epston','דייוויד אפסטון','בכל פעם שאנחנו שואלים שאלה,|אנחנו יוצרים|גרסה אפשרית של חיים.','orange'),
 ]
 qhtml = '\n'.join(f'''      <figure class="qcard has-blot" data-who="{w}" style="margin:0">
         {blot(col, 60+i*3, 'width:130px;top:-34px;left:-28px', 0.4)}
@@ -357,8 +355,7 @@ page('inspiration.html', 'השראה · אוריתא', 'ציטוטים להשר�
       <button class="chip" data-who="frankl" aria-pressed="false">ויקטור פרנקל</button>
       <button class="chip" data-who="lukas" aria-pressed="false">אליזבת לוקאס</button>
       <button class="chip" data-who="parton" aria-pressed="false">דולי פרטון</button>
-      <button class="chip" data-who="white" aria-pressed="false">מייקל וייט</button>
-      <button class="chip" data-who="epston" aria-pressed="false">דייוויד אפסטון</button>
+      <button class="chip" data-who="white" aria-pressed="false">מייקל וייט ודייוויד אפסטון</button>
     </div>
     <div class="quote-grid">
 {qhtml}
