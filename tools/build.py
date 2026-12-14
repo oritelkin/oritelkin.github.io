@@ -208,7 +208,7 @@ page('workshop.html', f'{WS} · סדנה עם אורית אלקין', 'סדנה 
     </div>
     <div class="cards">
       <div class="card has-blot">{blot('green', 41, 'width:120px;top:-30px;left:-20px', 0.4)}<h3>יסודות תיאורטיים</h3><p style="margin:0">רעיונות מרכזיים מהלוגותרפיה ומהגישה הנרטיבית, בשפה פשוטה ונגישה.</p></div>
-      <div class="card has-blot">{blot('blue', 47, 'width:120px;top:-30px;left:-20px', 0.4)}<h3>התנסות חווייתית</h3><p style="margin:0">כתיבה, מטאפורות, קלפים ושיחה בקבוצה קטנה, כדי שהרעיונות יעברו מהראש אל החוויה.</p></div>
+      <div class="card has-blot">{blot('blue', 47, 'width:120px;top:-30px;left:-20px', 0.4)}<h3>התנסות חווייתית</h3><p style="margin:0">שיחה בקבוצה קטנה, מטאפורות, קלפים וכתיבה, על מנת להעביר את הרעיונות מהראש לחוויה הפיזית.</p></div>
       <div class="card has-blot">{blot('violet', 53, 'width:120px;top:-30px;left:-20px', 0.4)}<h3>פרקטיקה ליום־יום</h3><p style="margin:0">כלים קטנים ומעשיים שאפשר לקחת הביתה ולהמשיך איתם גם אחרי שהסדנה מסתיימת.</p></div>
     </div>
   </div>
