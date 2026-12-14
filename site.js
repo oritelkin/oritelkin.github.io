@@ -2,7 +2,7 @@
 // אחרי פריסת Google Apps Script מדביקים כאן את כתובת ה-Web App.
 // כל עוד הכתובת ריקה, הטפסים פועלים במצב תצוגה ולא שולחים דבר.
 const SITE_CONFIG = {
-  endpoint: ""
+  endpoint: "https://script.google.com/macros/s/AKfycbwuPkVY1pN8CRF0vcNSEQaS7nelT1nwUfRTdaDMUrU50NGyx-wP0Y_zhOKCDwNps7St/exec"
 };
 
 // תפריט במובייל
